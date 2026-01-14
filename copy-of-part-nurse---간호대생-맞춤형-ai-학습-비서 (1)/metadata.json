@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Part-Nurse - 간호대생 맞춤형 AI 학습 비서",
+  "description": "방대한 전공 지식과 국가고시 대비를 위해 의학 용어, 간호 과정(Nursing Process), 사례 기반 퀴즈를 제공하는 스마트 AI 학습 도구입니다.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
